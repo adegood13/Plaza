@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="AskBobAI">
+  <g transform="translate(6 8)">
+    <rect x="0" y="0" width="48" height="48" rx="12" fill="#132e42"/>
+    <circle cx="17" cy="22" r="4" fill="#1f8a9d"/>
+    <circle cx="31" cy="22" r="4" fill="#1f8a9d"/>
+    <rect x="14" y="32" width="20" height="4" rx="2" fill="#ffffff"/>
+    <rect x="22" y="-4" width="4" height="8" rx="2" fill="#1f8a9d"/>
+    <circle cx="24" cy="-6" r="3" fill="#1f8a9d"/>
+  </g>
+  <text x="66" y="34" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="700" fill="#132e42">askbob</text>
+  <text x="158" y="34" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="700" fill="#1f8a9d">ai</text>
+  <text x="66" y="50" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="9" font-weight="600" letter-spacing="2" fill="#1f8a9d">ANSWERS, GROUNDED</text>
+</svg>
